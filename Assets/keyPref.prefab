@@ -177,8 +177,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4291536255
-  m_fontColor: {r: 0.4972659, g: 0.6459486, b: 0.79622644, a: 1}
+    rgba: 4281150765
+  m_fontColor: {r: 0.21960786, g: 0.21960786, b: 0.21960786, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -292,7 +292,7 @@ MonoBehaviour:
   textObject: {fileID: 8811196828088327489}
   displayText: a key to a private island! well, okay, to a mailbox, so what's now?
     my mailbox is also a little island... of trust
-  prefabToSpawn: {fileID: 0}
+  prefabToSpawn: {fileID: 3783340199868612698, guid: 31f32f4b6ee1fd94c97a3772fbe9f1ec, type: 3}
 --- !u!212 &7649305509041016788
 SpriteRenderer:
   serializedVersion: 3
